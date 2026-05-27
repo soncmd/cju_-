@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Noto+Sans:wght@400;500;700&family=Inter:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-blue: #00346f;
+  --color-electric-green: #00FF9C;
+  --color-deep-navy: #1C2B53;
+  --color-soft-blue: #EFF6FC;
+  --color-background-blue: #f5faff;
+  --color-ink-black: #121212;
+  --color-on-surface: #151d21;
+  --color-on-surface-variant: #424751;
+  --color-surface-container-high: #e2e9ef;
+  --color-secondary-container: #bfcdff;
+  --color-on-secondary-container: #485681;
+  --color-tertiary-container: #005832;
+  --color-on-tertiary-container: #00d883;
+  --color-surface-container-high: #e2e9ef;
+  --color-surface-container-lowest: #ffffff;
+  --color-pure-white: #ffffff;
+  --color-outline-variant: #c2c6d3;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  
+  --font-display: "Sora", "Noto Sans KR", sans-serif;
+  --font-sans: "Noto Sans KR", "Noto Sans", "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-background-blue);
+    color: var(--color-on-surface);
+  }
+}
+
+/* Custom utilities */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.thick-underline {
+  position: relative;
+}
+.thick-underline::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 4px;
+  background: #00FF9C;
+  transition: width 0.3s;
+  margin-top: 2px;
+}
+.thick-underline:hover::after {
+  width: 100%;
+}
+

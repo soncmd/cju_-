@@ -1,0 +1,6 @@
+{
+  "name": "청주대학교 모바일 포털",
+  "description": "역사에 묻고 미래에 답하는 청주대학교의 공식 모바일 포털 서비스입니다. 신입생 모집, 학과 안내, 캠퍼스 라이프 및 스마트 입학 안내 서비스를 제공합니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
